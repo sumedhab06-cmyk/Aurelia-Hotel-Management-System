@@ -1,0 +1,19 @@
+{
+  "rooms": [
+    {"id": 101,"type": "Single","price": 120.0,"floor": "1st","amenities": "WiFi, TV","status": "Available","guestName": "-","guestEmail": "-","guestPhone": "-","checkInDate": "-","checkOutDate": "-","nights": 0,"notes": ""},
+    {"id": 102,"type": "Double","price": 180.0,"floor": "1st","amenities": "WiFi, TV, Mini-bar","status": "Available","guestName": "-","guestEmail": "-","guestPhone": "-","checkInDate": "-","checkOutDate": "-","nights": 0,"notes": ""},
+    {"id": 201,"type": "Deluxe","price": 280.0,"floor": "2nd","amenities": "WiFi, TV, Jacuzzi","status": "Available","guestName": "-","guestEmail": "-","guestPhone": "-","checkInDate": "-","checkOutDate": "-","nights": 0,"notes": ""},
+    {"id": 202,"type": "Double","price": 185.0,"floor": "2nd","amenities": "WiFi, TV","status": "Available","guestName": "-","guestEmail": "-","guestPhone": "-","checkInDate": "-","checkOutDate": "-","nights": 0,"notes": ""},
+    {"id": 301,"type": "Presidential Suite","price": 650.0,"floor": "3rd","amenities": "WiFi, TV, Kitchen, Pool View","status": "Available","guestName": "-","guestEmail": "-","guestPhone": "-","checkInDate": "-","checkOutDate": "-","nights": 0,"notes": ""},
+    {"id": 302,"type": "Deluxe","price": 295.0,"floor": "3rd","amenities": "WiFi, TV, Balcony","status": "Available","guestName": "-","guestEmail": "-","guestPhone": "-","checkInDate": "-","checkOutDate": "-","nights": 0,"notes": ""},
+    {"id": 401,"type": "Single","price": 125.0,"floor": "4th","amenities": "WiFi, TV","status": "Available","guestName": "-","guestEmail": "-","guestPhone": "-","checkInDate": "-","checkOutDate": "-","nights": 0,"notes": ""},
+    {"id": 402,"type": "Double","price": 190.0,"floor": "4th","amenities": "WiFi, TV, Sea View","status": "Available","guestName": "-","guestEmail": "-","guestPhone": "-","checkInDate": "-","checkOutDate": "-","nights": 0,"notes": ""},
+    {"id": 103,"type": "Single","price": 140.0,"floor": "1st","amenities": "WiFi, TV, Fridge","status": "Available","guestName": "-","guestEmail": "-","guestPhone": "-","checkInDate": "-","checkOutDate": "-","nights": 0,"notes": ""}
+  ],
+  "logs": [
+    {"roomId": "201","issue": "AC not cooling","priority": "High","status": "Resolved","date": "2026-04-05"},
+    {"roomId": "401","issue": "Leaking faucet","priority": "Medium","status": "Resolved","date": "2026-04-05"},
+    {"roomId": "101","issue": "AC leaking","priority": "Critical","status": "Resolved","date": "2026-04-06"},
+    {"roomId": "101","issue": "AC leaking","priority": "High","status": "Resolved","date": "2026-04-08"}
+  ]
+}

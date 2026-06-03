@@ -1,0 +1,19 @@
+# Compiled Java files
+*.class
+
+# VS Code
+.vscode/
+
+# JavaFX SDKs
+openjfx-17.0.18_windows-x64_bin-sdk/
+openjfx-25.0.2_windows-x64_bin-sdk/
+
+# ZIP files
+*.zip
+
+# Generated files
+Invoice_Room_*.txt
+
+# OS files
+.DS_Store
+Thumbs.db
